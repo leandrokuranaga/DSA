@@ -1,0 +1,14 @@
+C:\Projetos\AnotherRepeatedWord\bin\Debug\net8.0\AnotherRepeatedWord.exe
+C:\Projetos\AnotherRepeatedWord\bin\Debug\net8.0\AnotherRepeatedWord.deps.json
+C:\Projetos\AnotherRepeatedWord\bin\Debug\net8.0\AnotherRepeatedWord.runtimeconfig.json
+C:\Projetos\AnotherRepeatedWord\bin\Debug\net8.0\AnotherRepeatedWord.dll
+C:\Projetos\AnotherRepeatedWord\bin\Debug\net8.0\AnotherRepeatedWord.pdb
+C:\Projetos\AnotherRepeatedWord\obj\Debug\net8.0\AnotherRepeatedWord.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\AnotherRepeatedWord\obj\Debug\net8.0\AnotherRepeatedWord.AssemblyInfoInputs.cache
+C:\Projetos\AnotherRepeatedWord\obj\Debug\net8.0\AnotherRepeatedWord.AssemblyInfo.cs
+C:\Projetos\AnotherRepeatedWord\obj\Debug\net8.0\AnotherRepeatedWord.csproj.CoreCompileInputs.cache
+C:\Projetos\AnotherRepeatedWord\obj\Debug\net8.0\AnotherRepeatedWord.dll
+C:\Projetos\AnotherRepeatedWord\obj\Debug\net8.0\refint\AnotherRepeatedWord.dll
+C:\Projetos\AnotherRepeatedWord\obj\Debug\net8.0\AnotherRepeatedWord.pdb
+C:\Projetos\AnotherRepeatedWord\obj\Debug\net8.0\AnotherRepeatedWord.genruntimeconfig.cache
+C:\Projetos\AnotherRepeatedWord\obj\Debug\net8.0\ref\AnotherRepeatedWord.dll

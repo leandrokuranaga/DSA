@@ -1,0 +1,14 @@
+C:\Projetos\DSA\bin\Debug\net8.0\DSA.exe
+C:\Projetos\DSA\bin\Debug\net8.0\DSA.deps.json
+C:\Projetos\DSA\bin\Debug\net8.0\DSA.runtimeconfig.json
+C:\Projetos\DSA\bin\Debug\net8.0\DSA.dll
+C:\Projetos\DSA\bin\Debug\net8.0\DSA.pdb
+C:\Projetos\DSA\obj\Debug\net8.0\DSA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\DSA\obj\Debug\net8.0\DSA.AssemblyInfoInputs.cache
+C:\Projetos\DSA\obj\Debug\net8.0\DSA.AssemblyInfo.cs
+C:\Projetos\DSA\obj\Debug\net8.0\DSA.csproj.CoreCompileInputs.cache
+C:\Projetos\DSA\obj\Debug\net8.0\DSA.dll
+C:\Projetos\DSA\obj\Debug\net8.0\refint\DSA.dll
+C:\Projetos\DSA\obj\Debug\net8.0\DSA.pdb
+C:\Projetos\DSA\obj\Debug\net8.0\DSA.genruntimeconfig.cache
+C:\Projetos\DSA\obj\Debug\net8.0\ref\DSA.dll

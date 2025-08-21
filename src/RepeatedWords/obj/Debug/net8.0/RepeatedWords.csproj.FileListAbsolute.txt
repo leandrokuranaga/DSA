@@ -1,0 +1,14 @@
+C:\Projetos\DSA\bin\Debug\net8.0\RepeatedWords.exe
+C:\Projetos\DSA\bin\Debug\net8.0\RepeatedWords.deps.json
+C:\Projetos\DSA\bin\Debug\net8.0\RepeatedWords.runtimeconfig.json
+C:\Projetos\DSA\bin\Debug\net8.0\RepeatedWords.dll
+C:\Projetos\DSA\bin\Debug\net8.0\RepeatedWords.pdb
+C:\Projetos\DSA\obj\Debug\net8.0\RepeatedWords.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\DSA\obj\Debug\net8.0\RepeatedWords.AssemblyInfoInputs.cache
+C:\Projetos\DSA\obj\Debug\net8.0\RepeatedWords.AssemblyInfo.cs
+C:\Projetos\DSA\obj\Debug\net8.0\RepeatedWords.csproj.CoreCompileInputs.cache
+C:\Projetos\DSA\obj\Debug\net8.0\RepeatedWords.dll
+C:\Projetos\DSA\obj\Debug\net8.0\refint\RepeatedWords.dll
+C:\Projetos\DSA\obj\Debug\net8.0\RepeatedWords.pdb
+C:\Projetos\DSA\obj\Debug\net8.0\RepeatedWords.genruntimeconfig.cache
+C:\Projetos\DSA\obj\Debug\net8.0\ref\RepeatedWords.dll

@@ -1,0 +1,14 @@
+C:\Projetos\DSA\src\FizzBuzz\bin\Debug\net8.0\FizzBuzz.exe
+C:\Projetos\DSA\src\FizzBuzz\bin\Debug\net8.0\FizzBuzz.deps.json
+C:\Projetos\DSA\src\FizzBuzz\bin\Debug\net8.0\FizzBuzz.runtimeconfig.json
+C:\Projetos\DSA\src\FizzBuzz\bin\Debug\net8.0\FizzBuzz.dll
+C:\Projetos\DSA\src\FizzBuzz\bin\Debug\net8.0\FizzBuzz.pdb
+C:\Projetos\DSA\src\FizzBuzz\obj\Debug\net8.0\FizzBuzz.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\DSA\src\FizzBuzz\obj\Debug\net8.0\FizzBuzz.AssemblyInfoInputs.cache
+C:\Projetos\DSA\src\FizzBuzz\obj\Debug\net8.0\FizzBuzz.AssemblyInfo.cs
+C:\Projetos\DSA\src\FizzBuzz\obj\Debug\net8.0\FizzBuzz.csproj.CoreCompileInputs.cache
+C:\Projetos\DSA\src\FizzBuzz\obj\Debug\net8.0\FizzBuzz.dll
+C:\Projetos\DSA\src\FizzBuzz\obj\Debug\net8.0\refint\FizzBuzz.dll
+C:\Projetos\DSA\src\FizzBuzz\obj\Debug\net8.0\FizzBuzz.pdb
+C:\Projetos\DSA\src\FizzBuzz\obj\Debug\net8.0\FizzBuzz.genruntimeconfig.cache
+C:\Projetos\DSA\src\FizzBuzz\obj\Debug\net8.0\ref\FizzBuzz.dll

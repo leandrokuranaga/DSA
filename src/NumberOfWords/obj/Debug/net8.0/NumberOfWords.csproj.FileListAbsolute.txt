@@ -1,0 +1,14 @@
+C:\Projetos\NumberOfWords\bin\Debug\net8.0\NumberOfWords.exe
+C:\Projetos\NumberOfWords\bin\Debug\net8.0\NumberOfWords.deps.json
+C:\Projetos\NumberOfWords\bin\Debug\net8.0\NumberOfWords.runtimeconfig.json
+C:\Projetos\NumberOfWords\bin\Debug\net8.0\NumberOfWords.dll
+C:\Projetos\NumberOfWords\bin\Debug\net8.0\NumberOfWords.pdb
+C:\Projetos\NumberOfWords\obj\Debug\net8.0\NumberOfWords.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\NumberOfWords\obj\Debug\net8.0\NumberOfWords.AssemblyInfoInputs.cache
+C:\Projetos\NumberOfWords\obj\Debug\net8.0\NumberOfWords.AssemblyInfo.cs
+C:\Projetos\NumberOfWords\obj\Debug\net8.0\NumberOfWords.csproj.CoreCompileInputs.cache
+C:\Projetos\NumberOfWords\obj\Debug\net8.0\NumberOfWords.dll
+C:\Projetos\NumberOfWords\obj\Debug\net8.0\refint\NumberOfWords.dll
+C:\Projetos\NumberOfWords\obj\Debug\net8.0\NumberOfWords.pdb
+C:\Projetos\NumberOfWords\obj\Debug\net8.0\NumberOfWords.genruntimeconfig.cache
+C:\Projetos\NumberOfWords\obj\Debug\net8.0\ref\NumberOfWords.dll

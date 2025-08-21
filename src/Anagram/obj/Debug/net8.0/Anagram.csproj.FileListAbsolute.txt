@@ -1,0 +1,14 @@
+C:\Projetos\Anagram\bin\Debug\net8.0\Anagram.exe
+C:\Projetos\Anagram\bin\Debug\net8.0\Anagram.deps.json
+C:\Projetos\Anagram\bin\Debug\net8.0\Anagram.runtimeconfig.json
+C:\Projetos\Anagram\bin\Debug\net8.0\Anagram.dll
+C:\Projetos\Anagram\bin\Debug\net8.0\Anagram.pdb
+C:\Projetos\Anagram\obj\Debug\net8.0\Anagram.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\Anagram\obj\Debug\net8.0\Anagram.AssemblyInfoInputs.cache
+C:\Projetos\Anagram\obj\Debug\net8.0\Anagram.AssemblyInfo.cs
+C:\Projetos\Anagram\obj\Debug\net8.0\Anagram.csproj.CoreCompileInputs.cache
+C:\Projetos\Anagram\obj\Debug\net8.0\Anagram.dll
+C:\Projetos\Anagram\obj\Debug\net8.0\refint\Anagram.dll
+C:\Projetos\Anagram\obj\Debug\net8.0\Anagram.pdb
+C:\Projetos\Anagram\obj\Debug\net8.0\Anagram.genruntimeconfig.cache
+C:\Projetos\Anagram\obj\Debug\net8.0\ref\Anagram.dll

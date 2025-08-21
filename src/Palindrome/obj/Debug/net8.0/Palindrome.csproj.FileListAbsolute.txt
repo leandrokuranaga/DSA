@@ -1,0 +1,14 @@
+C:\Projetos\Palindrome\bin\Debug\net8.0\Palindrome.exe
+C:\Projetos\Palindrome\bin\Debug\net8.0\Palindrome.deps.json
+C:\Projetos\Palindrome\bin\Debug\net8.0\Palindrome.runtimeconfig.json
+C:\Projetos\Palindrome\bin\Debug\net8.0\Palindrome.dll
+C:\Projetos\Palindrome\bin\Debug\net8.0\Palindrome.pdb
+C:\Projetos\Palindrome\obj\Debug\net8.0\Palindrome.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\Palindrome\obj\Debug\net8.0\Palindrome.AssemblyInfoInputs.cache
+C:\Projetos\Palindrome\obj\Debug\net8.0\Palindrome.AssemblyInfo.cs
+C:\Projetos\Palindrome\obj\Debug\net8.0\Palindrome.csproj.CoreCompileInputs.cache
+C:\Projetos\Palindrome\obj\Debug\net8.0\Palindrome.dll
+C:\Projetos\Palindrome\obj\Debug\net8.0\refint\Palindrome.dll
+C:\Projetos\Palindrome\obj\Debug\net8.0\Palindrome.pdb
+C:\Projetos\Palindrome\obj\Debug\net8.0\Palindrome.genruntimeconfig.cache
+C:\Projetos\Palindrome\obj\Debug\net8.0\ref\Palindrome.dll

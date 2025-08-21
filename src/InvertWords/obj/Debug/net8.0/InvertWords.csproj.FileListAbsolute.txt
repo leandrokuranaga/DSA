@@ -1,0 +1,14 @@
+C:\Projetos\InvertWords\bin\Debug\net8.0\InvertWords.exe
+C:\Projetos\InvertWords\bin\Debug\net8.0\InvertWords.deps.json
+C:\Projetos\InvertWords\bin\Debug\net8.0\InvertWords.runtimeconfig.json
+C:\Projetos\InvertWords\bin\Debug\net8.0\InvertWords.dll
+C:\Projetos\InvertWords\bin\Debug\net8.0\InvertWords.pdb
+C:\Projetos\InvertWords\obj\Debug\net8.0\InvertWords.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\InvertWords\obj\Debug\net8.0\InvertWords.AssemblyInfoInputs.cache
+C:\Projetos\InvertWords\obj\Debug\net8.0\InvertWords.AssemblyInfo.cs
+C:\Projetos\InvertWords\obj\Debug\net8.0\InvertWords.csproj.CoreCompileInputs.cache
+C:\Projetos\InvertWords\obj\Debug\net8.0\InvertWords.dll
+C:\Projetos\InvertWords\obj\Debug\net8.0\refint\InvertWords.dll
+C:\Projetos\InvertWords\obj\Debug\net8.0\InvertWords.pdb
+C:\Projetos\InvertWords\obj\Debug\net8.0\InvertWords.genruntimeconfig.cache
+C:\Projetos\InvertWords\obj\Debug\net8.0\ref\InvertWords.dll

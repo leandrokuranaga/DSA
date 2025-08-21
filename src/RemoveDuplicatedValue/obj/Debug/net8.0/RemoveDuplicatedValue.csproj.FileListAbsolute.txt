@@ -1,0 +1,14 @@
+C:\Projetos\RemoveDuplicatedValue\bin\Debug\net8.0\RemoveDuplicatedValue.exe
+C:\Projetos\RemoveDuplicatedValue\bin\Debug\net8.0\RemoveDuplicatedValue.deps.json
+C:\Projetos\RemoveDuplicatedValue\bin\Debug\net8.0\RemoveDuplicatedValue.runtimeconfig.json
+C:\Projetos\RemoveDuplicatedValue\bin\Debug\net8.0\RemoveDuplicatedValue.dll
+C:\Projetos\RemoveDuplicatedValue\bin\Debug\net8.0\RemoveDuplicatedValue.pdb
+C:\Projetos\RemoveDuplicatedValue\obj\Debug\net8.0\RemoveDuplicatedValue.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\RemoveDuplicatedValue\obj\Debug\net8.0\RemoveDuplicatedValue.AssemblyInfoInputs.cache
+C:\Projetos\RemoveDuplicatedValue\obj\Debug\net8.0\RemoveDuplicatedValue.AssemblyInfo.cs
+C:\Projetos\RemoveDuplicatedValue\obj\Debug\net8.0\RemoveDuplicatedValue.csproj.CoreCompileInputs.cache
+C:\Projetos\RemoveDuplicatedValue\obj\Debug\net8.0\RemoveDuplicatedValue.dll
+C:\Projetos\RemoveDuplicatedValue\obj\Debug\net8.0\refint\RemoveDuplicatedValue.dll
+C:\Projetos\RemoveDuplicatedValue\obj\Debug\net8.0\RemoveDuplicatedValue.pdb
+C:\Projetos\RemoveDuplicatedValue\obj\Debug\net8.0\RemoveDuplicatedValue.genruntimeconfig.cache
+C:\Projetos\RemoveDuplicatedValue\obj\Debug\net8.0\ref\RemoveDuplicatedValue.dll

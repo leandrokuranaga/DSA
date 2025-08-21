@@ -1,0 +1,14 @@
+C:\Projetos\Reverse\bin\Debug\net8.0\Reverse.exe
+C:\Projetos\Reverse\bin\Debug\net8.0\Reverse.deps.json
+C:\Projetos\Reverse\bin\Debug\net8.0\Reverse.runtimeconfig.json
+C:\Projetos\Reverse\bin\Debug\net8.0\Reverse.dll
+C:\Projetos\Reverse\bin\Debug\net8.0\Reverse.pdb
+C:\Projetos\Reverse\obj\Debug\net8.0\Reverse.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\Reverse\obj\Debug\net8.0\Reverse.AssemblyInfoInputs.cache
+C:\Projetos\Reverse\obj\Debug\net8.0\Reverse.AssemblyInfo.cs
+C:\Projetos\Reverse\obj\Debug\net8.0\Reverse.csproj.CoreCompileInputs.cache
+C:\Projetos\Reverse\obj\Debug\net8.0\Reverse.dll
+C:\Projetos\Reverse\obj\Debug\net8.0\refint\Reverse.dll
+C:\Projetos\Reverse\obj\Debug\net8.0\Reverse.pdb
+C:\Projetos\Reverse\obj\Debug\net8.0\Reverse.genruntimeconfig.cache
+C:\Projetos\Reverse\obj\Debug\net8.0\ref\Reverse.dll
